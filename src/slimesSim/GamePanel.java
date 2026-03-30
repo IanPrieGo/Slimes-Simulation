@@ -19,7 +19,7 @@ public class GamePanel extends JPanel implements Runnable{
 	
 	int FPS = 24; //Frame rate al que se dibujara el juego en la pantalla
 	
-	int oneSecondInNano = 1000000000;
+	public static int oneSecondInNano = 1000000000;
 	
 	public GamePanel() {
 		
